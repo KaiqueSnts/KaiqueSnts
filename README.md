@@ -54,5 +54,5 @@ I'm focused on growing into a **Software Development Engineer in Test (SDET)** a
 
 # 📫 Connect with me
 
-- LinkedIn: [Kaique Santos](COLE_AQUI_O_LINK_DO_SEU_LINKEDIN)
+- LinkedIn: [Kaique Santos]([(https://www.linkedin.com/in/kaique-dos-santos-magalh%C3%A3es-5a0152436/)])
 - Email: kaique.santos.qa@outlook.com
